@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thebergharrisburg.com/sitemap.xml
