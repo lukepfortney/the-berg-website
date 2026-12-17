@@ -38,9 +38,10 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .25s
 header.solid{background:rgba(28,42,63,.97);box-shadow:0 2px 18px rgba(0,0,0,.18)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:74px;color:var(--snow)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand svg{width:44px;height:36px}
+.brand svg{width:84px;height:32px}
 .brand .t{display:block;font-size:10px;letter-spacing:.55em;opacity:.85;line-height:1}
-.brand .b{display:block;font-size:24px;letter-spacing:.16em;font-weight:500;line-height:1.05}
+.brand .b{display:block;font-size:19px;letter-spacing:.3em;font-weight:600;line-height:1;white-space:nowrap}
+@media(max-width:420px){.brand svg{width:64px;height:24px}.brand .b{font-size:16px}}
 nav{display:flex;align-items:center;gap:26px;font-size:15px;letter-spacing:.06em}
 nav a{text-decoration:none;opacity:.9}
 nav a:hover{opacity:1;color:#fff}
@@ -162,8 +163,8 @@ section{scroll-margin-top:70px}
 <header id="hdr">
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="The Berg home">
-      <svg viewBox="0 0 122 100" aria-hidden="true"><path d="M2 98 V56 L30 36 L48 48 V98 Z" fill="#8d99a8"/><path d="M78 98 V52 L98 38 L120 54 V98 Z" fill="#8d99a8"/><path d="M36 98 V44 L68 12 L92 38 V98 Z" fill="#f4f5f7"/><rect x="60" y="30" width="8" height="68" fill="#1c2a3f"/></svg>
-      <span><span class="t">THE</span><span class="b">BERG</span></span>
+      <svg viewBox="0 0 220 84" aria-hidden="true"><path d="M14 78 V56 M62 56 V38" stroke="#f4f5f7" stroke-width="3" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M8 56 H62" stroke="#f4f5f7" stroke-width="5" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M56 39.8 L124 18.1" stroke="#f4f5f7" stroke-width="5" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M104 24.5 L118 20 V78 H104 Z" fill="#f4f5f7"/><path d="M118 32 H174" stroke="#f4f5f7" stroke-width="5" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M170 32 V78" stroke="#f4f5f7" stroke-width="3" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M128 42 h32 v8 h-32 Z" stroke="#f4f5f7" stroke-width="2.4" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M166 47.3 L212 54.2" stroke="#f4f5f7" stroke-width="5" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M206 53.3 V78" stroke="#f4f5f7" stroke-width="3" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M74 78 V62 h16 V78" stroke="#f4f5f7" stroke-width="2.4" fill="none" stroke-linejoin="miter" stroke-linecap="square"/><path d="M0 78 H220" stroke="#f4f5f7" stroke-width="6.5" fill="none" stroke-linejoin="miter" stroke-linecap="butt"/></svg>
+      <span class="b">THE BERG</span>
     </a>
     <nav>
       <a href="#homes">Homes</a>
